@@ -1,15 +1,15 @@
 class Mfdoit < Formula
   desc "High-efficiency personal task manager"
-  homepage "https://github.com/wreckingadm/mfdoit"
-  version "1.23.1"
+  homepage "https://github.com/boxdev-llc/mfdoit"
+  version "1.24.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/wreckingadm/homebrew-mfdoit/releases/download/mfdoit-cli-v1.23.1/mfdoit-v1.23.1-ac79fa0-darwin-arm64.tar.gz"
-      sha256 "de069d262dbba0e2094e1c8e15bb0eb6950e53c96f8766e12fe8eabd4642d7c3"
+      url "https://github.com/boxdev-llc/homebrew-mfdoit/releases/download/mfdoit-cli-v1.24.0/mfdoit-v1.24.0-9dfb84b-darwin-arm64.tar.gz"
+      sha256 "2aa0fb6c26fd35dbaa5baaf07883b3091c0769d7a5e0ea3a8a819ad9945bbbdc"
     elsif Hardware::CPU.intel?
-      url "https://github.com/wreckingadm/homebrew-mfdoit/releases/download/mfdoit-cli-v1.23.1/mfdoit-v1.23.1-ac79fa0-darwin-x64.tar.gz"
-      sha256 "560c0ac78299e1ad53f8c9266ec9c190b45099af16be6d6db7783bdddb65ea12"
+      url "https://github.com/boxdev-llc/homebrew-mfdoit/releases/download/mfdoit-cli-v1.24.0/mfdoit-v1.24.0-9dfb84b-darwin-x64.tar.gz"
+      sha256 "6a5d7843e0b50016fb165884118f9771b5b92808c7eaf290c46623119f19f787"
     end
   end
 
